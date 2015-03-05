@@ -216,7 +216,7 @@ resposta: {jogo || erro, MOTIVO}
 * LOGOUT
 
 ```java
-uri: /jogo
+uri: /logout
 
 parametros: {
     token: TOKEN
