@@ -1,4 +1,4 @@
-1. CADASTRO
+* CADASTRO
 
 ```java
 uri: /cadastro
@@ -10,7 +10,7 @@ parametros: {
 
 resposta: {sucesso || erro, MOTIVO}
 ```
-2. LOGIN
+* LOGIN
 
 ```java
 uri: /login
@@ -23,7 +23,7 @@ parametros: {
 resposta: {token || erro, MOTIVO}
 ```
 
-3. CRIAR JOGO
+* CRIAR JOGO
 
 
 ```java
@@ -38,7 +38,7 @@ parametros: {
 resposta: {jogoId || erro, MOTIVO}
 ```
 
-4. ENTRAR EM JOGO
+* ENTRAR EM JOGO
 
 ```java
 uri: /entrar
@@ -51,7 +51,7 @@ parametros: {
 resposta: {sucesso || erro, MOTIVO}
 ```
 
-5. SAIR DO JOGO
+* SAIR DO JOGO
 
 ```java
 uri: /sair
@@ -64,7 +64,7 @@ parametros: {
 resposta: {sucesso || erro, MOTIVO}
 ```
 
-6. ALTERAR JOGO
+* ALTERAR JOGO
 
 ```java
 uri: /alterar
@@ -79,7 +79,7 @@ parametros: {
 resposta: {sucesso || erro, MOTIVO}
 ```
 
-7. INICIAR JOGO
+* INICIAR JOGO
 
 ```java
 uri: /iniciar
