@@ -130,7 +130,7 @@ parametros: {
     jogoId: JOGOID
 }
 
-resposta: {sucesso|| erro, MOTIVO}
+resposta: {sucesso || erro, MOTIVO}
 ```
 
 * EXCLUIR JOGO
