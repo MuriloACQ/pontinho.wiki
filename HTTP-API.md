@@ -32,6 +32,7 @@ uri: /criar
 parametros: {
     token: TOKEN,
     capacidade: NUMEROJOGADORES,
+    fichas: NUMEROFICHAS,
     timeout: TIMEOUTMINUTOS
 }
 
@@ -73,6 +74,7 @@ parametros: {
     token: TOKEN,
     jogoId: IDJOGO,
     capacidade: NUMEROJOGADORES,
+    fichas: NUMEROFICHAS,
     timeout: TIMEOUTMINUTOS
 }
 
@@ -90,4 +92,135 @@ parametros: {
 }
 
 resposta: {sucesso || erro, MOTIVO}
+```
+
+* DISTRIBUIR CARTAS
+
+```java
+uri: /distribuir
+
+parametros: {
+    token: TOKEN,
+    jogoId: IDJOGO
+}
+
+resposta: {cartas || erro, MOTIVO}
+```
+
+* LISTAR MEUS JOGOS
+
+```java
+uri: /jogos
+
+parametros: {
+    token: TOKEN,
+    status: STATUS
+}
+
+resposta: {jogos || erro, MOTIVO}
+```
+
+* EXCLUIR JOGO
+
+```java
+uri: /excluir
+
+parametros: {
+    token: TOKEN,
+    jogoId: JOGOID
+}
+
+resposta: {sucesso|| erro, MOTIVO}
+```
+
+* EXCLUIR JOGO
+
+```java
+uri: /excluir
+
+parametros: {
+    token: TOKEN,
+    jogoId: JOGOID
+}
+
+resposta: {sucesso || erro, MOTIVO}
+```
+
+* COMPRAR CARTA
+
+```java
+uri: /comprar
+
+parametros: {
+    token: TOKEN,
+    jogoId: JOGOID
+}
+
+resposta: {carta || erro, MOTIVO}
+```
+
+* JOGAR CARTA
+
+```java
+uri: /jogar
+
+parametros: {
+    token: TOKEN,
+    jogoId: JOGOID,
+    carta: CARTAID
+}
+
+resposta: {sucesso || erro, MOTIVO}
+```
+
+* PAGAR FICHA
+
+```java
+uri: /pagar
+
+parametros: {
+    token: TOKEN,
+    jogoId: JOGOID
+}
+
+resposta: {sucesso || erro, MOTIVO}
+```
+
+
+* CONSULTAR MAO
+
+```java
+uri: /mao
+
+parametros: {
+    token: TOKEN,
+    jogoId: JOGOID
+}
+
+resposta: {cartas || erro, MOTIVO}
+```
+
+* OBTER JOGO
+
+```java
+uri: /jogo
+
+parametros: {
+    token: TOKEN,
+    jogoId: JOGOID
+}
+
+resposta: {jogo || erro, MOTIVO}
+```
+
+* LOGOUT
+
+```java
+uri: /jogo
+
+parametros: {
+    token: TOKEN
+}
+
+resposta: {sucesso|| erro, MOTIVO}
 ```
