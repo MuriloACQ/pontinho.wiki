@@ -1,1 +1,79 @@
-Welcome to the pontinho wiki!
+1. CADASTRO
+
+uri: /cadastro
+
+parametros: {
+    usuario: USUARIO,
+    senha: SENHA
+}
+
+resposta: {sucesso || erro, MOTIVO}
+
+2. LOGIN
+
+uri: /login
+
+parametros: {
+    usuario: USUARIO,
+    senha: SENHA
+}
+
+resposta: {token || erro, MOTIVO}
+
+3. CRIAR JOGO
+
+uri: /criar
+
+parametros: {
+    token: TOKEN,
+    capacidade: NUMEROdeJOGADORES,
+    timeout: TIMEOUTemMINUTOS
+}
+
+resposta: {jogoId || erro, MOTIVO}
+
+4. ENTRAR EM JOGO
+
+uri: /entrar
+
+parametros: {
+    token: TOKEN,
+    jogoId: IDdoJOGO
+}
+
+resposta: {sucesso || erro, MOTIVO}
+
+5. SAIR DO JOGO
+
+uri: /sair
+
+parametros: {
+    token: TOKEN,
+    jogoId: IDdoJOGO
+}
+
+resposta: {sucesso || erro, MOTIVO}
+
+6. ALTERAR JOGO
+
+uri: /alterar
+
+parametros: {
+    token: TOKEN,
+    jogoId: IDdoJOGO,
+    capacidade: NUMEROdeJOGADORES,
+    timeout: TIMEOUTemMINUTOS
+}
+
+resposta: {sucesso || erro, MOTIVO}
+
+7. INICIAR JOGO
+
+uri: /iniciar
+
+parametros: {
+    token: TOKEN,
+    jogoId: IDdoJOGO
+}
+
+resposta: {sucesso || erro, MOTIVO}
