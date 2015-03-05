@@ -31,8 +31,8 @@ uri: /criar
 
 parametros: {
     token: TOKEN,
-    capacidade: NUMEROdeJOGADORES,
-    timeout: TIMEOUTemMINUTOS
+    capacidade: NUMEROJOGADORES,
+    timeout: TIMEOUTMINUTOS
 }
 
 resposta: {jogoId || erro, MOTIVO}
@@ -58,7 +58,7 @@ uri: /sair
 
 parametros: {
     token: TOKEN,
-    jogoId: IDdoJOGO
+    jogoId: IDJOGO
 }
 
 resposta: {sucesso || erro, MOTIVO}
@@ -71,9 +71,9 @@ uri: /alterar
 
 parametros: {
     token: TOKEN,
-    jogoId: IDdoJOGO,
-    capacidade: NUMEROdeJOGADORES,
-    timeout: TIMEOUTemMINUTOS
+    jogoId: IDJOGO,
+    capacidade: NUMEROJOGADORES,
+    timeout: TIMEOUTMINUTOS
 }
 
 resposta: {sucesso || erro, MOTIVO}
@@ -86,7 +86,7 @@ uri: /iniciar
 
 parametros: {
     token: TOKEN,
-    jogoId: IDdoJOGO
+    jogoId: IDJOGO
 }
 
 resposta: {sucesso || erro, MOTIVO}
