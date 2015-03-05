@@ -222,5 +222,17 @@ parametros: {
     token: TOKEN
 }
 
-resposta: {sucesso|| erro, MOTIVO}
+resposta: {sucesso || erro, MOTIVO}
+```
+
+* CONSULTA VITORIAS
+
+```java
+uri: /vitorias
+
+parametros: {
+    token: TOKEN
+}
+
+resposta: {vitorias || erro, MOTIVO}
 ```
