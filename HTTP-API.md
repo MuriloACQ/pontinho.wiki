@@ -45,7 +45,7 @@ uri: /entrar
 
 parametros: {
     token: TOKEN,
-    jogoId: IDdoJOGO
+    jogoId: IDJOGO
 }
 
 resposta: {sucesso || erro, MOTIVO}
