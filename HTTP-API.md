@@ -220,7 +220,7 @@ sucesso = "sucesso"
 token = texto (ex.: "a2e63ee01401aaeca78be023dfbb8c59")
 jogoId = int (ex.: 1020)
 jogos = array de objetos javascript (ex.: [{id: 1020, status: 0}, {id:1030, status: 1}])
-cartas = array de objetos javascript (ex.: [{id:a_1, descricao: "A de ouros"}, {id:10_1, descricao: "10 de ouros"}])
+cartas = array de objetos javascript (ex.: [{id:"a_1", descricao: "A de ouros"}, {id:"10_1", descricao: "10 de ouros"}])
 jogo = objeto javascript (ex.: {
     id: 1020,
     status: "jogando",
