@@ -50,6 +50,7 @@ parametros: {
     token: TOKEN,
     jogoId: IDJOGO
 }
+```
 
 * CONSULTAR STATUS DE JOGO
 
