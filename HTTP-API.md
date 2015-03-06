@@ -225,7 +225,7 @@ jogo = objeto javascript (ex.: {
     id: 1020,
     status: "jogando",
     resultado: null, //(texto)
-    mesa: [{id:7_1, descricao: "7 de ouros"}, {id:8_1, descricao: "8 de ouros"}],
+    mesa: [{id:"7_1", descricao: "7 de ouros"}, {id:"8_1", descricao: "8 de ouros"}],
     minhaVez: true,
     vez: "murilo",
     jogadores: [{nome: "murilo", fichas: 13, cartas: 25}, {nome: "thalita", fichas: 15, cartas: 25}],
