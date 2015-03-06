@@ -243,13 +243,13 @@ status = objeto javascript (ex.: {
 
 jogos = array de objetos javascript (ex.: [{id: 1020, status: 0}, {id:1030, status: 1}])
 
-cartas = array de objetos javascript (ex.: [{id:"a_1", descricao: "A de ouros"}, {id:"10_1", descricao: "10 de ouros"}])
+cartas = array de objetos javascript (ex.: [{id:"1_a", descricao: "A de ouros"}, {id:"1_10", descricao: "10 de ouros"}])
 
 jogo = objeto javascript (ex.: {
     id: 1020,
     status: "jogando",
     resultado: null, //(texto)
-    mesa: [{id:"7_1", descricao: "7 de ouros"}, {id:"8_1", descricao: "8 de ouros"}],
+    mesa: [{id:"1_7", descricao: "7 de ouros"}, {id:"1_8", descricao: "8 de ouros"}],
     minhaVez: true,
     vez: "murilo",
     jogadores: [{nome: "murilo", fichas: 13, cartas: 25}, {nome: "thalita", fichas: 15, cartas: 25}],
