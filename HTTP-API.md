@@ -228,8 +228,11 @@ resposta: {vitorias || erro, MOTIVO}
 
 ```java
 sucesso = "sucesso"
+
 token = texto (ex.: "a2e63ee01401aaeca78be023dfbb8c59")
+
 jogoId = int (ex.: 1020)
+
 status = objeto javascript (ex.: {
     id: 1020,
     status: "aberto",
@@ -237,8 +240,11 @@ status = objeto javascript (ex.: {
     capacidade: 4,
     timeout: 5
 })
+
 jogos = array de objetos javascript (ex.: [{id: 1020, status: 0}, {id:1030, status: 1}])
+
 cartas = array de objetos javascript (ex.: [{id:"a_1", descricao: "A de ouros"}, {id:"10_1", descricao: "10 de ouros"}])
+
 jogo = objeto javascript (ex.: {
     id: 1020,
     status: "jogando",
@@ -250,5 +256,6 @@ jogo = objeto javascript (ex.: {
     montanteFichas: 2,
     timeout: [] //(nome de usuarios com timeout)
 })
+
 vitorias = int (ex.: 3)
 ```
