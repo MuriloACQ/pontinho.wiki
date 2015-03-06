@@ -94,19 +94,6 @@ parametros: {
 resposta: {sucesso || erro, MOTIVO}
 ```
 
-* DISTRIBUIR CARTAS
-
-```java
-uri: /distribuir
-
-parametros: {
-    token: TOKEN,
-    jogoId: IDJOGO
-}
-
-resposta: {cartas || erro, MOTIVO}
-```
-
 * LISTAR MEUS JOGOS
 
 ```java
