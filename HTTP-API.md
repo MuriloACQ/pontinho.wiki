@@ -230,7 +230,7 @@ jogo = objeto javascript (ex.: {
     vez: "murilo",
     jogadores: [{nome: "murilo", fichas: 13, cartas: 25}, {nome: "thalita", fichas: 15, cartas: 25}],
     montanteFichas: 2,
-    timeout: null //(nome do usuario com timeout)
+    timeout: [] //(nome de usuarios com timeout)
 })
 vitorias = int (ex.: 3)
 ```
